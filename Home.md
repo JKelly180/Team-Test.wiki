@@ -4,7 +4,7 @@ Mapped drives
 
 17:11
 
- 
+[[/ProjectTestMedia/media/image1.png]]
 
 ![This is not right. HKEY shows physically mounted devices. Network
 mapped drives are located in HKCU\\Network The letters under Network are
