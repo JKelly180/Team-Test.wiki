@@ -10,7 +10,7 @@ Mapped drives
 mapped drives are located in HKCU\\Network The letters under Network are
 the drive letters. Patrick Burnett 16 Sign in Proposed as answer by
 doctorcb Thursday, September 24 2015 4:58 PM Wednesday, October 10, 2012
-7:35 PM ](.\ProjectTestMedia\/media/image1.png){width="5.0in"
+7:35 PM ](/ProjectTestMedia/media/image1.png){width="5.0in"
 height="1.6875in"}
 
 Finding it in regsitry
